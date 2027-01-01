@@ -4669,3 +4669,23 @@ footer > .footer-names {
     display: block;
   }
 }
+
+/* V10.5 — Centrage horizontal des contenus des cinq blocs d'étapes.
+   Le médaillon conserve sa colonne à gauche ; la marge droite compense
+   exactement cette réservation pour centrer le contenu dans le panneau. */
+.event-card {
+  padding-left: 8px;
+  padding-right: 68px;
+}
+@media (max-width: 850px) {
+  .event-card {
+    padding-left: 8px;
+    padding-right: 64px;
+  }
+}
+@media (max-width: 600px) {
+  .event-card {
+    padding-left: 5px;
+    padding-right: 48px;
+  }
+}
