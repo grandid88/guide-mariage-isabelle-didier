@@ -4627,8 +4627,8 @@ footer > .footer-names {
 }
 @media (max-width: 600px) {
   .footer-jewel-tree {
-    width: 115px;
-    left: 12;
-    opacity: 0.52;
+    width: 65px;
+    left: 5px;
+    opacity: 0.45;
   }
 }
